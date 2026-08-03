@@ -1,1 +1,71 @@
-test
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samuel's Services | Lawn Care & 3D Printing</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background-color: #0f172a; color: #f8fafc; text-align: center; padding: 20px; }
+    
+    header { padding: 40px 20px; }
+    h1 { font-size: 2.5rem; margin-bottom: 10px; color: #38bdf8; }
+    p.subtitle { color: #94a3b8; font-size: 1.1rem; }
+
+    .container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; max-width: 1000px; margin: 30px auto; }
+    
+    .card { background: #1e293b; border-radius: 12px; padding: 30px; flex: 1; min-width: 300px; border: 1px solid #334155; text-align: left; }
+    .card h2 { color: #facc15; margin-bottom: 15px; font-size: 1.8rem; }
+    .card.print h2 { color: #a855f7; }
+    
+    ul { list-style: none; margin: 20px 0; }
+    li { margin-bottom: 10px; color: #cbd5e1; padding-left: 20px; position: relative; }
+    li::before { content: "✓"; position: absolute; left: 0; color: #22c55e; }
+
+    .btn { display: inline-block; width: 100%; text-align: center; padding: 12px; background: #2563eb; color: white; text-decoration: none; border-radius: 8px; font-weight: bold; margin-top: 15px; transition: 0.2s; }
+    .btn:hover { background: #1d4ed8; }
+    .btn-green { background: #16a34a; }
+    .btn-green:hover { background: #15803d; }
+
+    footer { margin-top: 50px; color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Samuel's Local Services</h1>
+    <p class="subtitle">Quality Lawn Maintenance & Custom 3D Fabrication in Roanoke, VA</p>
+  </header>
+
+  <div class="container">
+    <!-- Lawn Care Section -->
+    <div class="card">
+      <h2>🌱 Lawn Care & Yard Work</h2>
+      <p>Reliable neighborhood lawn care services to keep your yard looking sharp.</p>
+      <ul>
+        <li>Lawn Mowing & Edging</li>
+        <li>Grass Clipping Cleanup</li>
+        <li>Basic Yard Cleanups</li>
+      </ul>
+      <a href="mailto:your-email@gmail.com?subject=Lawn Care Quote" class="btn btn-green">Get a Mowing Quote</a>
+    </div>
+
+    <!-- 3D Printing Section -->
+    <div class="card print">
+      <h2>🖨️ Custom 3D Printing</h2>
+      <p>High-quality 3D printing for functional parts, custom designs, and replacements.</p>
+      <ul>
+        <li>Custom Parts & Prototypes</li>
+        <li>Replacement Hardware</li>
+        <li>PLA, PETG & Custom Filament</li>
+      </ul>
+      <a href="mailto:your-email@gmail.com?subject=3D Print Request" class="btn">Request a Print</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Samuel's Services • Serving the Roanoke Area</p>
+  </footer>
+
+</body>
+</html>
