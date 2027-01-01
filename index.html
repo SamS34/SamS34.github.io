@@ -1,64 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- If you serve the app under a subpath, set --base-href; keep the trailing slash. -->
+  <base href="/">
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Samuel's Services | Lawn Care & 3D Printing</title>
-  <link rel="stylesheet" href="style.css">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Curio — offline-first inventory workbench for records, photos, storage maps and intake.">
+  <meta name="theme-color" content="#123A32">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Installed web app metadata -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Curio">
+  <meta name="application-name" content="Curio">
+  <meta name="msapplication-TileColor" content="#123A32">
+  <meta name="msapplication-TileImage" content="icons/Icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <title>Curio — Inventory Intelligence</title>
+  <script src="pwa.js" defer></script>
 </head>
-<body>
-
-  <!-- Background Animated Blobs -->
-  <div class="blob blob-1"></div>
-  <div class="blob blob-2"></div>
-
-  <header>
-    <div class="badge">Roanoke, VA</div>
-    <h1>Samuel's Services</h1>
-    <p class="subtitle">Precision 3D Printing & Professional Lawn Care</p>
-  </header>
-
-  <main class="container">
-    
-    <!-- Lawn Care Card -->
-    <div class="card lawn-card">
-      <div class="card-icon">🌱</div>
-      <h2>Lawn Care</h2>
-      <p class="description">Quality neighborhood yard maintenance to keep your lawn looking sharp all season long.</p>
-      
-      <ul class="features">
-        <li><span>✓</span> Lawn Mowing & Edging</li>
-        <li><span>✓</span> Grass Clipping Cleanup</li>
-        <li><span>✓</span> Yard Cleanups & Debris Removal</li>
-      </ul>
-
-      <a href="mailto:your-email@gmail.com?subject=Lawn Care Quote Request" class="btn btn-green">
-        Get a Free Quote
-      </a>
-    </div>
-
-    <!-- 3D Printing Card -->
-    <div class="card print-card">
-      <div class="card-icon">🖨️</div>
-      <h2>3D Printing</h2>
-      <p class="description">Custom functional parts, rapid prototyping, and durable hardware replacements.</p>
-      
-      <ul class="features">
-        <li><span>✓</span> Custom Parts & CAD Prototypes</li>
-        <li><span>✓</span> PLA, PETG & Specialty Materials</li>
-        <li><span>✓</span> High Precision & Clean Finish</li>
-      </ul>
-
-      <a href="mailto:your-email@gmail.com?subject=3D Printing Order Request" class="btn btn-purple">
-        Request a Print
-      </a>
-    </div>
-
-  </main>
-
-  <footer>
-    <p>© 2026 Samuel's Services • Serving the Roanoke Area</p>
-  </footer>
-
+<body style="margin:0;background:#F2F1EB;">
+  <noscript>
+    <p style="font-family: system-ui, sans-serif; padding: 24px; color: #17211E; background: #F2F1EB;">
+      Curio needs JavaScript to run.
+    </p>
+  </noscript>
+  <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
